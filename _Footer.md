@@ -1,0 +1,1 @@
+本 Wiki 由 `tools/publish_wiki.py` 自动镜像（内容以 [在线交互版](https://3366434156.github.io/survivalcraft-notes/) 为准）· 引擎源码：<https://gitee.com/SC-SPM/SurvivalcraftApi>
